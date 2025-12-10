@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Портфолио — Ваше Имя</title>
+  <meta name="description" content="Короткое описание портфолио.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand">
+          <svg viewBox="0 0 64 64" role="img" aria-label="Логотип SP" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="32" cy="32" r="30"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          opacity="0.12"/>
+
+  <rect x="16" y="20" width="32" height="24" rx="6"
+        fill="currentColor"
+        opacity="0.18"/>
+
+  <text x="32" y="36"
+        text-anchor="middle"
+        font-size="16"
+        font-family="Inter, Arial, sans-serif"
+        fill="currentColor"
+        font-weight="600">
+    SP
+  </text>
+</svg>
+
+          <div>
+            <strong>Попков Иван</strong>
+            <div style="font-size:12px;color:var(--muted)">Разработка • Верстка • Веб</div>
+          </div>
+        </div>
+        <div class="menu" id="menu">
+          <a href="#home">Главная</a>
+          <a href="#about">Обо мне</a>
+          <a href="#portfolio">Портфолио</a>
+          <a href="#contacts">Контакты</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="home" class="hero" aria-label="Главная секция">
+      <div class="card">
+        <h1>Привет! Я — веб‑разработчик</h1>
+        <p class="about">Я создаю современные веб-приложения, сайты и интерфейсы. Работаю с фронтендом и знаю бэкенд. Мой подход сочетает практичность и эстетику: я внимательно изучаю задачу, предлагаю концепцию, работаю с дизайнерами и довожу проект до готового результата, удобного для клиента и понятного для аудитории. Ниже - примеры моих работ и контакты.</p>
+      </div>
+
+      <aside class="card" style="text-align:center">
+        <img src="original.jpg" alt="Оригинальная фотография" style="width:100%;height:auto;border-radius:8px;display:block">
+        <div style="margin-top:10px;color:var(--muted);font-size:14px">Это я</div>
+      </aside>
+    </section>
+
+    <section id="about" style="margin-top:28px">
+      <h2>Обо мне</h2>
+      <div class="card">
+        <p>Я работаю в данной индустрии более двух лет. Моё портфолио включает проекты созданные в качестве обучения. Созданные мной проекты предусматривают все, что требуется для комфортного использования веб-приложений. Я стремлюсь реализовать все, что требует клиент, все задачи - будут выполнены!</p>
+      </div>
+    </section>
+
+    <section id="portfolio" style="margin-top:28px">
+      <h2>Портфолио</h2>
+      <div class="card">
+        <p style="color:var(--muted)">Ниже - пример моих работ.</p>
+        <div class="gallery" role="list">
+          <img src="kross_i_tochka.jpg" alt="Работа 1">
+          <img src="pin1.jpg" alt="Работа 2">
+          <img src="pin2.jpg" alt="Работа 2">
+
+        </div>
+    </section>
+
+    <section id="contacts" style="margin-top:28px">
+      <h2>Контакты</h2>
+      <div class="card">
+        <form id="contactForm" novalidate>
+          <label>Имя<input type="text" id="name" name="name" placeholder="Как вас зовут" required></label>
+          <label>Email<input type="email" id="email" name="email" placeholder="example@mail.ru" required></label>
+          <label>Сообщение<textarea id="message" name="message" rows="5" placeholder="Коротко о задаче" required></textarea></label>
+          <div style="display:flex;gap:8px;align-items:center"><button type="submit">Отправить</button><div id="formMsg" style="color:var(--muted);font-size:14px"></div></div>
+        </form>
+        <p style="margin-top:12px;color:var(--muted)">Или свяжитесь по телефону и почте:</p>
+        <p><a href="tel:+79770323558">+7 (977) 032-35-58</a> · <a href="mailto:ivanpopkov06022007@gmail.com">ivanpopkov06022007@gmail.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="card" style="display:flex;flex-direction:column;gap:8px;align-items:center">
+        <div style="font-size:14px">© Попков Иван — <span id="year"></span></div>
+        <div class="social" aria-label="Социальные сети">
+          <a href="https://vk.com/mrgold07" target="_blank" rel="noopener" aria-label="VK">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+       xmlns="http://www.w3.org/2000/svg">
+    <path d="M12.65 17.98c-5.14 0-8.05-3.52-8.17-9.36H7c.09 4.03 1.86 5.72 3.27 6.06V8.62h2.6v4.22c1.38-.15 2.83-1.72 3.32-4.22h2.42c-.37 2.12-1.35 3.77-2.76 4.88 1.41.85 2.33 2.48 2.71 4.49h-2.67c-.44-1.94-1.54-3.42-3.02-3.57v3.57h-2.6v-3.57c-1.54.2-2.63 1.63-3.02 3.57H4.53c.47-2.04 1.47-3.67 2.9-4.55-1.36-1.06-2.31-2.73-2.65-4.87h2.42c.48 2.47 1.93 3.97 3.31 4.16V8.62h2.6v9.36z"
+          fill="currentColor"/>
+  </svg>
+</a>
+          <a href="https://t.me/E_xodus" target="_blank" rel="noopener" aria-label="Telegram">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+       xmlns="http://www.w3.org/2000/svg">
+    <path d="M9.96 15.57L9.82 19c.34 0 .49-.15.67-.33l1.6-1.54 3.32 2.43c.61.34 1.05.17 1.21-.57l2.2-10.36v-.01c.2-.97-.35-1.35-.94-1.12L3.9 10.27c-.93.36-.92.88-.17 1.11l3.97 1.24 9.21-5.8c.43-.27.82-.12.5.17l-7.55 6.58z"
+          fill="currentColor"/>
+  </svg>
+</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const links = document.querySelectorAll('.menu a');
+    const sections = Array.from(links).map(l => document.querySelector(l.getAttribute('href')));
+    function onScroll(){
+      const pos = window.scrollY + 120;
+      sections.forEach((sec,i)=>{
+        if(!sec) return;
+        const top = sec.offsetTop;
+        const bottom = top + sec.offsetHeight;
+        links[i].classList.toggle('active', pos >= top && pos < bottom);
+      });
+    }
+    window.addEventListener('scroll', onScroll);
+    onScroll();
+
+    const form = document.getElementById('contactForm');
+    const email = document.getElementById('email');
+    const formMsg = document.getElementById('formMsg');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      formMsg.textContent = '';
+      const val = email.value.trim();
+      if(!val.includes('@')){
+        formMsg.textContent = 'Ошибка: неверный email (не найден символ @)';
+        email.focus();
+        return;
+      }
+      formMsg.textContent = 'Спасибо — сообщение принято';
+      form.reset();
+    });
+
+    document.querySelectorAll('a,button,input,textarea').forEach(el=>el.addEventListener('focus',()=>el.style.outline='3px solid rgba(0,102,204,0.12)'));
+  </script>
+</body>
+</html>
